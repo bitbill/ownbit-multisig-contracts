@@ -1,3 +1,7 @@
+# New version
+
+From Ownbit 5.2.0, the EVM ms is using v12, v13, v22 version (in the new directory).
+
 # ownbit-multisig-contracts
 
 Now latest enterprise version uses:
